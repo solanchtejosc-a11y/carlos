@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidrodrilling | Perforación de Pozos Profundos</title>
+    <meta name="description" content="Perforación de pozos profundos para parcelas, terrenos y sectores rurales. Conoce Hidrodrilling y solicita información sobre tu proyecto directamente por WhatsApp.">
+    
+    <!-- SEO & Local Business (Placeholders for Future) -->
+    <meta name="keywords" content="perforación de pozos profundos, pozos profundos, perforación de pozos, perforación de pozos de agua, extracción de agua subterránea, pozo profundo para parcela, pozo profundo para terreno, pozos de agua, perforación de pozos Chile, solución de agua para parcelas">
+    <meta name="author" content="Hidrodrilling">
+    <meta property="og:title" content="Hidrodrilling | Perforación de Pozos Profundos">
+    <meta property="og:description" content="Soluciones en pozos profundos para acceder al agua que necesitas. Evaluación personalizada para tu terreno.">
+    <meta property="og:type" content="website">
+    <!-- PENDIENTE: <meta property="og:url" content="https://www.hidrodrilling.cl"> -->
+    <!-- PENDIENTE: <meta property="og:image" content="URL_IMAGEN_DESTACADA"> -->
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts: Inter for general text, Montserrat for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#0B4F6C', // Azul profundo
+                        'brand-light-blue': '#01A7C2', // Azul agua
+                        'brand-green': '#4F772D', // Verde natural
+                        'brand-light-green': '#7BA05B', // Verde secundario
+                        'brand-earth': '#A67C52', // Tono tierra
+                        'brand-dark': '#1F2933', // Texto oscuro
+                        'brand-gray': '#F5F7F8', // Gris muy claro
+                        'whatsapp': '#25D366' // Color WhatsApp oficial
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; color: #1F2933; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; }
+        
+        .whatsapp-float {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        .bg-pattern {
+            background-color: #F5F7F8;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230b4f6c' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .nav-scrolled {
+            @apply bg-white shadow-md py-2 transition-all duration-300;
+        }
+        .nav-transparent {
+            @apply bg-transparent py-4 transition-all duration-300;
+        }
+    </style>
+</head>
+<body class="antialiased bg-white">
+
+    <!-- WhatsApp Data Configuration -->
+    <script>
+        const waNumber = "56948928982";
+        const messages = {
+            hero: "Hola Hidrodrilling, vi su página web y quiero solicitar información para evaluar la perforación de un pozo profundo.",
+            service: "Hola Hidrodrilling, quiero evaluar un proyecto de pozo profundo en mi terreno. ¿Qué información necesitan?",
+            quote: "Hola Hidrodrilling, quisiera cotizar un proyecto de perforación de pozo profundo.",
+            faq: "Hola Hidrodrilling, tengo algunas preguntas sobre la perforación de un pozo profundo.",
+            final: "Hola Hidrodrilling, quiero conversar sobre una solución de agua para mi terreno."
+        };
+
+        function getWaUrl(msgKey) {
+            return `https://wa.me/${waNumber}?text=${encodeURIComponent(messages[msgKey])}`;
+        }
+    </script>
+
+    <!-- Navbar -->
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-sm shadow-sm py-3">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <!-- PENDIENTE: Reemplazar icono con Logo Oficial -->
+                        <i data-lucide="droplet" class="h-8 w-8 text-brand-light-blue"></i>
+                        <span class="font-heading font-bold text-2xl text-brand-blue tracking-tight">HIDRODRILLING</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#solucion" class="text-brand-dark hover:text-brand-blue font-medium transition-colors">Servicios</a>
+                    <a href="#proceso" class="text-brand-dark hover:text-brand-blue font-medium transition-colors">Cómo trabajamos</a>
+                    <a href="#proyectos" class="text-brand-dark hover:text-brand-blue font-medium transition-colors">Proyectos</a>
+                    <a href="#nosotros" class="text-brand-dark hover:text-brand-blue font-medium transition-colors">Nosotros</a>
+                    <a href="#faq" class="text-brand-dark hover:text-brand-blue font-medium transition-colors">FAQ</a>
+                    
+                    <a href="#" onclick="window.open(getWaUrl('hero'), '_blank')" class="bg-brand-blue hover:bg-brand-light-blue text-white px-6 py-2.5 rounded-lg font-semibold transition-colors flex items-center gap-2 shadow-md">
+                        Solicitar evaluación
+                    </a>
+                </nav>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-brand-dark hover:text-brand-blue focus:outline-none p-2">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#solucion" class="block px-3 py-3 rounded-md text-base font-medium text-brand-dark hover:bg-brand-gray hover:text-brand-blue mobile-link">Servicios</a>
+                <a href="#proceso" class="block px-3 py-3 rounded-md text-base font-medium text-brand-dark hover:bg-brand-gray hover:text-brand-blue mobile-link">Cómo trabajamos</a>
+                <a href="#proyectos" class="block px-3 py-3 rounded-md text-base font-medium text-brand-dark hover:bg-brand-gray hover:text-brand-blue mobile-link">Proyectos</a>
+                <a href="#nosotros" class="block px-3 py-3 rounded-md text-base font-medium text-brand-dark hover:bg-brand-gray hover:text-brand-blue mobile-link">Nosotros</a>
+                <a href="#faq" class="block px-3 py-3 rounded-md text-base font-medium text-brand-dark hover:bg-brand-gray hover:text-brand-blue mobile-link">FAQ</a>
+                <div class="pt-4 px-3">
+                    <a href="#" onclick="window.open(getWaUrl('hero'), '_blank')" class="w-full flex justify-center items-center gap-2 bg-brand-blue text-white px-4 py-3 rounded-lg font-semibold text-center">
+                        <i data-lucide="message-circle" class="h-5 w-5"></i>
+                        Solicitar evaluación
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 1 - HERO / PORTADA -->
+    <section id="inicio" class="relative pt-28 pb-16 md:pt-40 md:pb-24 lg:pt-48 lg:pb-32 overflow-hidden bg-brand-gray">
+        <!-- Abstract background shapes -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-light-blue opacity-10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-brand-green opacity-10 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+                <!-- Text Content -->
+                <div class="max-w-2xl">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold text-brand-blue leading-tight mb-6">
+                        Soluciones en pozos profundos para acceder al agua que necesitas
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-600 mb-8 font-medium leading-relaxed">
+                        Realizamos perforación de pozos profundos para parcelas, terrenos y sectores rurales, con atención profesional y orientación personalizada para cada proyecto.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-6">
+                        <a href="#" onclick="window.open(getWaUrl('hero'), '_blank')" class="bg-brand-green hover:bg-green-700 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-3 transform hover:-translate-y-1 w-full sm:w-auto text-center">
+                            <i data-lucide="phone" class="h-5 w-5"></i>
+                            SOLICITAR EVALUACIÓN
+                        </a>
+                        <a href="#proceso" class="bg-white border-2 border-brand-blue text-brand-blue hover:bg-brand-gray px-8 py-4 rounded-xl font-bold text-lg transition-colors flex items-center justify-center w-full sm:w-auto text-center">
+                            Conocer cómo trabajamos
+                        </a>
+                    </div>
+                    
+                    <p class="text-sm text-gray-500 italic flex items-center gap-2">
+                        <i data-lucide="info" class="h-4 w-4"></i>
+                        Cuéntanos sobre tu terreno y conversemos sobre tu proyecto.
+                    </p>
+
+                    <!-- Microbenefits -->
+                    <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-gray-200 pt-8">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-brand-light-blue/10 p-2 rounded-lg text-brand-light-blue">
+                                <i data-lucide="target" class="h-5 w-5"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-brand-dark">Evaluación<br>personalizada</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="bg-brand-green/10 p-2 rounded-lg text-brand-green">
+                                <i data-lucide="users" class="h-5 w-5"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-brand-dark">Atención<br>directa</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="bg-brand-earth/10 p-2 rounded-lg text-brand-earth">
+                                <i data-lucide="map-pin" class="h-5 w-5"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-brand-dark">Para terrenos y<br>sectores rurales</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="relative w-full h-[400px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl group">
+                    <!-- Placeholder: [IMAGEN REAL RECOMENDADA: maquinaria de Hidrodrilling perforando en terreno rural.] -->
+                    <img src="https://placehold.co/800x1000/0b4f6c/ffffff?text=Maquinaria+Perforando+\n(Placeholder)" alt="Máquina perforadora de pozos profundos en terreno" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-blue/80 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6 text-white">
+                        <p class="font-semibold flex items-center gap-2">
+                            <i data-lucide="check-circle-2" class="h-5 w-5 text-brand-light-blue"></i>
+                            Especialistas en terreno
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2 - IDENTIFICACIÓN DEL PROBLEMA -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mb-6">
+                Cuando falta agua, todo el proyecto se vuelve más difícil
+            </h2>
+            <div class="w-24 h-1 bg-brand-light-blue mx-auto mb-8 rounded-full"></div>
+            
+            <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                Si tienes un terreno y el acceso al agua es limitado, insuficiente o inexistente, probablemente ya sabes cuánto puede condicionar cualquier proyecto.
+            </p>
+            <p class="text-lg text-gray-600 mb-10 leading-relaxed">
+                Desde el uso doméstico hasta actividades agrícolas o productivas, contar con una alternativa de abastecimiento estable puede marcar una diferencia importante.
+            </p>
+            
+            <div class="bg-brand-gray p-8 rounded-2xl border border-gray-100 shadow-sm relative">
+                <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-brand-blue text-white px-4 py-1 rounded-full text-sm font-semibold tracking-wide">
+                    LA ALTERNATIVA
+                </div>
+                <p class="text-xl font-medium text-brand-blue">
+                    Ahí es donde una perforación de pozo profundo puede convertirse en una alternativa a evaluar para encontrar una fuente de agua subterránea.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3 - LA SOLUCIÓN -->
+    <section id="solucion" class="py-20 bg-brand-blue text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Image -->
+                <div class="order-2 lg:order-1 relative rounded-2xl overflow-hidden shadow-xl h-[400px]">
+                     <!-- Placeholder: [IMAGEN RECOMENDADA: Vista cercana de perforación / Agua fluyendo] -->
+                    <img src="https://placehold.co/800x600/01A7C2/ffffff?text=Vista+Cercana+Perforación+\n(Placeholder)" alt="Detalle de perforación de pozo profundo" class="w-full h-full object-cover">
+                </div>
+                
+                <!-- Content -->
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold mb-6 text-white">
+                        Perforación de pozos profundos adaptada a cada proyecto
+                    </h2>
+                    <p class="text-lg text-blue-100 mb-8 leading-relaxed">
+                        En Hidrodrilling realizamos servicios de perforación orientados a proyectos que necesitan explorar alternativas para la extracción de agua subterránea. No trabajamos con soluciones estándar, porque sabemos que cada terreno es único.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-6 w-6 text-brand-light-blue flex-shrink-0 mt-0.5"></i>
+                            <span class="text-blue-50 font-medium">Cada terreno puede presentar condiciones distintas y la profundidad puede variar.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-6 w-6 text-brand-light-blue flex-shrink-0 mt-0.5"></i>
+                            <span class="text-blue-50 font-medium">El proyecto debe analizarse de manera individual para ofrecer la mejor orientación.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle" class="h-6 w-6 text-brand-light-blue flex-shrink-0 mt-0.5"></i>
+                            <span class="text-blue-50 font-medium">La cotización depende de las características y ubicación específicas de tu proyecto.</span>
+                        </li>
+                    </ul>
+
+                    <a href="#" onclick="window.open(getWaUrl('service'), '_blank')" class="inline-flex bg-brand-green hover:bg-green-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-lg hover:shadow-xl items-center gap-3">
+                        QUIERO EVALUAR MI PROYECTO
+                        <i data-lucide="arrow-right" class="h-5 w-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4 - PARA QUIÉNES ES EL SERVICIO -->
+    <section class="py-20 bg-brand-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mb-4">
+                    Soluciones para distintos tipos de terrenos y proyectos
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Adaptamos nuestra maquinaria y experiencia a la realidad de cada cliente.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-brand-light-blue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="map" class="h-7 w-7 text-brand-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Parcelas y terrenos</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Para propietarios que necesitan evaluar una alternativa de acceso al agua para desarrollar su propiedad.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-brand-light-blue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="home" class="h-7 w-7 text-brand-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Viviendas rurales</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Para proyectos habitacionales ubicados fuera de zonas con abastecimiento convencional de red.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-brand-green/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="tractor" class="h-7 w-7 text-brand-green"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Campos y agricultura</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Para terrenos donde el acceso al agua puede ser relevante para sostener actividades agrícolas.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-brand-earth/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="factory" class="h-7 w-7 text-brand-earth"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3">Proyectos productivos</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Para iniciativas comerciales o industriales que necesitan estudiar una solución de extracción de agua.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 5 - BENEFICIOS -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mb-6">
+                        Más que perforar: buscamos entregar una buena solución para tu proyecto
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Nuestro compromiso es acompañarte en todo el proceso, desde la primera consulta hasta la finalización del trabajo, entregando claridad y profesionalismo.
+                    </p>
+                     <div class="hidden lg:block w-full h-[300px] rounded-2xl overflow-hidden shadow-lg mt-8">
+                         <!-- Placeholder: [IMAGEN RECOMENDADA: Agua + entorno natural] -->
+                        <img src="https://placehold.co/600x400/4F772D/ffffff?text=Agua+y+Naturaleza+\n(Placeholder)" alt="Entorno natural con agua" class="w-full h-full object-cover">
+                     </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Benefit 1 -->
+                    <div class="flex gap-5 bg-brand-gray p-6 rounded-2xl border border-gray-50">
+                        <div class="flex-shrink-0 mt-1">
+                            <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-blue">
+                                <i data-lucide="droplets" class="h-6 w-6"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-brand-dark mb-2">Acceso al agua</h4>
+                            <p class="text-gray-600">Una alternativa para avanzar hacia una fuente de agua en terrenos donde el abastecimiento representa una necesidad crítica.</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 2 -->
+                    <div class="flex gap-5 bg-brand-gray p-6 rounded-2xl border border-gray-50">
+                        <div class="flex-shrink-0 mt-1">
+                            <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-blue">
+                                <i data-lucide="file-search" class="h-6 w-6"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-brand-dark mb-2">Evaluación personalizada</h4>
+                            <p class="text-gray-600">Cada proyecto tiene características distintas, por lo que la orientación debe considerar las condiciones particulares de tu terreno.</p>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 3 -->
+                    <div class="flex gap-5 bg-brand-gray p-6 rounded-2xl border border-gray-50">
+                        <div class="flex-shrink-0 mt-1">
+                            <div class="w-12 h-12 bg-white rounded-full shadow-sm flex items-center justify-center text-brand-blue">
+                                <i data-lucide="hard-hat" class="h-6 w-6"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-brand-dark mb-2">Atención profesional</h4>
+                            <p class="text-gray-600">Un servicio enfocado en mantener una comunicación clara y constante durante todo el proceso, sin tecnicismos innecesarios.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 6 - CÓMO TRABAJAMOS -->
+    <section id="proceso" class="py-20 bg-brand-gray relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-blue font-bold tracking-wider text-sm uppercase mb-2 block">Proceso de Trabajo</span>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mb-4">
+                    ¿Cómo comienza tu proyecto?
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    Hemos diseñado un proceso sencillo para guiarte paso a paso.
+                </p>
+                <!-- Comentario interno -->
+                <p class="text-xs text-orange-500 mt-2 italic bg-orange-100 inline-block px-2 py-1 rounded">
+                    [PENDIENTE: VALIDAR CON HIDRODRILLING LAS ETAPAS EXACTAS DEL PROCESO ANTES DE PUBLICAR.]
+                </p>
+            </div>
+
+            <div class="relative">
+                <!-- Vertical Line (Desktop only) -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-brand-light-blue to-brand-earth opacity-20"></div>
+
+                <div class="space-y-12">
+                    <!-- Step 1 -->
+                    <div class="relative flex flex-col md:flex-row items-center md:justify-between group">
+                        <div class="md:w-5/12 mb-6 md:mb-0 md:text-right">
+                            <h3 class="text-2xl font-bold text-brand-dark mb-2">1. Cuéntanos sobre tu terreno</h3>
+                            <p class="text-gray-600">Contáctanos por WhatsApp y entrega información básica sobre ubicación, necesidad y características generales del proyecto.</p>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 flex items-center justify-center w-14 h-14 bg-white border-4 border-brand-blue rounded-full shadow-lg z-10 transition-transform group-hover:scale-110">
+                            <span class="text-brand-blue font-bold text-xl">1</span>
+                        </div>
+                        <div class="md:w-5/12 bg-white p-4 rounded-xl shadow-sm border border-gray-100 hidden md:block opacity-0 group-hover:opacity-100 transition-opacity">
+                             <div class="flex items-center gap-3 text-brand-dark"><i data-lucide="message-circle" class="text-brand-blue h-5 w-5"></i><span>Paso simple y directo.</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative flex flex-col md:flex-row items-center md:justify-between group">
+                         <div class="md:w-5/12 bg-white p-4 rounded-xl shadow-sm border border-gray-100 hidden md:block opacity-0 group-hover:opacity-100 transition-opacity md:text-right">
+                             <div class="flex items-center justify-end gap-3 text-brand-dark"><span>Evaluación técnica inicial.</span><i data-lucide="search" class="text-brand-blue h-5 w-5"></i></div>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 flex items-center justify-center w-14 h-14 bg-white border-4 border-brand-light-blue rounded-full shadow-lg z-10 transition-transform group-hover:scale-110">
+                            <span class="text-brand-light-blue font-bold text-xl">2</span>
+                        </div>
+                        <div class="md:w-5/12 mt-6 md:mt-0 md:text-left">
+                            <h3 class="text-2xl font-bold text-brand-dark mb-2">2. Revisamos los antecedentes</h3>
+                            <p class="text-gray-600">Nuestro equipo analiza la información disponible y te orienta de forma transparente sobre los siguientes pasos a seguir.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative flex flex-col md:flex-row items-center md:justify-between group">
+                        <div class="md:w-5/12 mb-6 md:mb-0 md:text-right">
+                            <h3 class="text-2xl font-bold text-brand-dark mb-2">3. Evaluación y propuesta</h3>
+                            <p class="text-gray-600">Se determinan los requerimientos generales del proyecto y se prepara una propuesta técnica y económica según corresponda.</p>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 flex items-center justify-center w-14 h-14 bg-white border-4 border-brand-green rounded-full shadow-lg z-10 transition-transform group-hover:scale-110">
+                            <span class="text-brand-green font-bold text-xl">3</span>
+                        </div>
+                         <div class="md:w-5/12 bg-white p-4 rounded-xl shadow-sm border border-gray-100 hidden md:block opacity-0 group-hover:opacity-100 transition-opacity">
+                             <div class="flex items-center gap-3 text-brand-dark"><i data-lucide="file-text" class="text-brand-green h-5 w-5"></i><span>Transparencia en valores.</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative flex flex-col md:flex-row items-center md:justify-between group">
+                        <div class="md:w-5/12 bg-white p-4 rounded-xl shadow-sm border border-gray-100 hidden md:block opacity-0 group-hover:opacity-100 transition-opacity md:text-right">
+                             <div class="flex items-center justify-end gap-3 text-brand-dark"><span>Trabajo en terreno.</span><i data-lucide="settings" class="text-brand-earth h-5 w-5"></i></div>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 flex items-center justify-center w-14 h-14 bg-white border-4 border-brand-earth rounded-full shadow-lg z-10 transition-transform group-hover:scale-110">
+                            <span class="text-brand-earth font-bold text-xl">4</span>
+                        </div>
+                        <div class="md:w-5/12 mt-6 md:mt-0 md:text-left">
+                            <h3 class="text-2xl font-bold text-brand-dark mb-2">4. Ejecución del trabajo</h3>
+                            <p class="text-gray-600">Una vez aceptadas las condiciones, coordinamos la maquinaria y el equipo profesional para la realización del servicio en tu terreno.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="relative flex flex-col md:flex-row items-center md:justify-between group">
+                        <div class="md:w-5/12 mb-6 md:mb-0 md:text-right">
+                            <h3 class="text-2xl font-bold text-brand-dark mb-2">5. Finalización</h3>
+                            <p class="text-gray-600">Se completa el trabajo correspondiente al alcance acordado, buscando siempre el mejor resultado para tu necesidad.</p>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 flex items-center justify-center w-14 h-14 bg-brand-blue border-4 border-brand-blue text-white rounded-full shadow-lg z-10 transition-transform group-hover:scale-110">
+                            <i data-lucide="check" class="h-6 w-6"></i>
+                        </div>
+                         <div class="md:w-5/12 hidden md:block"></div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center">
+                    <a href="#" onclick="window.open(getWaUrl('quote'), '_blank')" class="inline-flex bg-white border-2 border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white px-8 py-3 rounded-xl font-bold text-lg transition-colors items-center gap-3">
+                        CONVERSAR SOBRE MI TERRENO
+                        <i data-lucide="message-circle" class="h-5 w-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 7 - BLOQUE EMOCIONAL / RESULTADO -->
+    <section class="relative py-24 bg-brand-dark">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+             <!-- Placeholder: [IMAGEN RECOMENDADA: Campo, parcela o terreno con agua disponible] -->
+            <img src="https://placehold.co/1920x800/1F2933/ffffff?text=Terreno+con+Agua+\n(Placeholder)" alt="Terreno rural chileno" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-blue/90 to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-2xl">
+                <h2 class="text-3xl md:text-5xl font-heading font-extrabold text-white leading-tight mb-6">
+                    El objetivo no es simplemente perforar. Es acercarte a una solución de agua para tu terreno.
+                </h2>
+                <p class="text-xl text-blue-50 mb-10 leading-relaxed font-light">
+                    Cada proyecto comienza con una necesidad distinta. Por eso, antes de hablar de metros o maquinaria, queremos entender qué necesitas y dónde se encuentra tu terreno.
+                </p>
+                <a href="#" onclick="window.open(getWaUrl('hero'), '_blank')" class="inline-flex bg-brand-green hover:bg-green-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-lg hover:shadow-xl items-center gap-3 transform hover:-translate-y-1">
+                    SOLICITAR EVALUACIÓN
+                    <i data-lucide="arrow-right" class="h-5 w-5"></i>
+                </a>
+                <p class="mt-4 text-sm text-blue-200">Cada proyecto se evalúa de manera personalizada.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 8 - PROYECTOS REALIZADOS -->
+    <section id="proyectos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mb-4">
+                    Trabajos y proyectos Hidrodrilling
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Conoce algunos de los proyectos en los que hemos trabajado, adaptándonos a diferentes condiciones de terreno.
+                </p>
+                <!-- Comentario interno -->
+                <div class="mt-4 inline-block bg-orange-100 border border-orange-300 text-orange-800 px-4 py-2 rounded-md text-sm">
+                    <strong>Aviso Administrador:</strong> Reemplazar estos bloques con trabajos reales de Hidrodrilling.
+                </div>
+            </div>
+
+            <!-- Projects Grid (Placeholders) -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1 Placeholder -->
+                <div class="bg-brand-gray rounded-2xl overflow-hidden shadow-sm border border-gray-100 group">
+                    <div class="h-48 bg-gray-200 relative overflow-hidden">
+                        <img src="https://placehold.co/600x400/cccccc/666666?text=FOTO+PROYECTO+01" alt="Proyecto 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-3 left-3 bg-brand-blue text-white text-xs font-bold px-3 py-1 rounded-full">
+                            Proyecto Real 01
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="map-pin" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Ubicación:</strong> [AGREGAR]</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="tag" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Tipo:</strong> [AGREGAR]</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="arrow-down-to-line" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Profundidad:</strong> [AGREGAR SI CORRESPONDE]</li>
+                        </ul>
+                        <p class="text-gray-700 text-sm border-t border-gray-200 pt-4">
+                            <strong>Descripción:</strong> [AGREGAR BREVE DESCRIPCIÓN Y RESULTADO DEL PROYECTO]
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 2 Placeholder -->
+                 <div class="bg-brand-gray rounded-2xl overflow-hidden shadow-sm border border-gray-100 group">
+                    <div class="h-48 bg-gray-200 relative overflow-hidden">
+                        <img src="https://placehold.co/600x400/cccccc/666666?text=FOTO+PROYECTO+02" alt="Proyecto 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-3 left-3 bg-brand-blue text-white text-xs font-bold px-3 py-1 rounded-full">
+                            Proyecto Real 02
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="map-pin" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Ubicación:</strong> [AGREGAR]</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="tag" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Tipo:</strong> [AGREGAR]</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="arrow-down-to-line" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Profundidad:</strong> [AGREGAR SI CORRESPONDE]</li>
+                        </ul>
+                        <p class="text-gray-700 text-sm border-t border-gray-200 pt-4">
+                            <strong>Descripción:</strong> [AGREGAR BREVE DESCRIPCIÓN Y RESULTADO DEL PROYECTO]
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 3 Placeholder -->
+                 <div class="bg-brand-gray rounded-2xl overflow-hidden shadow-sm border border-gray-100 group">
+                    <div class="h-48 bg-gray-200 relative overflow-hidden">
+                        <img src="https://placehold.co/600x400/cccccc/666666?text=FOTO+PROYECTO+03" alt="Proyecto 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute top-3 left-3 bg-brand-blue text-white text-xs font-bold px-3 py-1 rounded-full">
+                            Proyecto Real 03
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-2 mb-4 text-sm">
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="map-pin" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Ubicación:</strong> [AGREGAR]</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="tag" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Tipo:</strong> [AGREGAR]</li>
+                            <li class="flex items-start gap-2 text-gray-600"><i data-lucide="arrow-down-to-line" class="h-4 w-4 text-brand-light-blue mt-0.5"></i> <strong>Profundidad:</strong> [AGREGAR SI CORRESPONDE]</li>
+                        </ul>
+                        <p class="text-gray-700 text-sm border-t border-gray-200 pt-4">
+                            <strong>Descripción:</strong> [AGREGAR BREVE DESCRIPCIÓN Y RESULTADO DEL PROYECTO]
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-12 text-center">
+                 <p class="text-sm text-gray-500 mb-4">No mostramos precios genéricos porque cada terreno requiere una solución diferente.</p>
+                 <a href="#" onclick="window.open(getWaUrl('quote'), '_blank')" class="inline-flex items-center gap-2 text-brand-blue font-bold hover:text-brand-light-blue transition-colors group">
+                    Solicitar cotización para mi proyecto 
+                    <i data-lucide="arrow-right" class="h-4 w-4 transform group-hover:translate-x-1 transition-transform"></i>
+                 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 9 - PRUEBA SOCIAL (Testimonios) -->
+    <section class="py-20 bg-brand-gray bg-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mb-4">
+                    Lo que dicen nuestros clientes
+                </h2>
+                <!-- Comentario interno -->
+                <p class="text-xs text-orange-600 italic">
+                    [Aviso: Publicar solamente testimonios reales autorizados por clientes. No inventar.]
+                </p>
+            </div>
+
+            <!-- Testimonials Grid (Placeholders) -->
+            <div class="grid md:grid-cols-3 gap-6 opacity-70"> <!-- Opacity lowered to indicate placeholder status subtly -->
+                
+                <!-- Testimonial 1 Placeholder -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-dashed border-gray-300">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">
+                        "[TEXTO TESTIMONIO CLIENTE 1 - Esperando información real para reemplazar.]"
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-gray-100 pt-4">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500">
+                            <i data-lucide="user" class="h-5 w-5"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-dark text-sm">[NOMBRE CLIENTE 1]</p>
+                            <p class="text-xs text-gray-500">[Comuna/Sector] - [Tipo de proyecto]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 Placeholder -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-dashed border-gray-300">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">
+                        "[TEXTO TESTIMONIO CLIENTE 2 - Esperando información real para reemplazar.]"
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-gray-100 pt-4">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500">
+                            <i data-lucide="user" class="h-5 w-5"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-dark text-sm">[NOMBRE CLIENTE 2]</p>
+                            <p class="text-xs text-gray-500">[Comuna/Sector] - [Tipo de proyecto]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 Placeholder -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-dashed border-gray-300">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i><i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">
+                        "[TEXTO TESTIMONIO CLIENTE 3 - Esperando información real para reemplazar.]"
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-gray-100 pt-4">
+                        <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-500">
+                            <i data-lucide="user" class="h-5 w-5"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-brand-dark text-sm">[NOMBRE CLIENTE 3]</p>
+                            <p class="text-xs text-gray-500">[Comuna/Sector] - [Tipo de proyecto]</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 10 - SOBRE HIDRODRILLING -->
+    <section id="nosotros" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mb-6">
+                        Sobre Hidrodrilling
+                    </h2>
+                    
+                    <div class="prose prose-lg text-gray-600 mb-8">
+                        <p>
+                            <strong>Hidrodrilling</strong> se especializa en perforación de pozos profundos y proyectos orientados a la extracción de agua, trabajando con propietarios de terrenos, parcelas y sectores rurales que necesitan estudiar una alternativa de abastecimiento.
+                        </p>
+                        <p>
+                            Nuestro enfoque busca combinar trabajo profesional, atención cercana y orientación durante el proceso, asegurando que comprendas cada etapa sin necesidad de ser un experto técnico.
+                        </p>
+                    </div>
+
+                    <!-- Pending Data Blocks -->
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 mb-8">
+                        <h4 class="text-sm font-bold text-brand-dark uppercase tracking-wider mb-4 border-b pb-2">Información de la empresa <span class="text-xs text-orange-500 normal-case font-normal">(Datos pendientes)</span></h4>
+                        <ul class="space-y-3 text-sm text-gray-700">
+                            <li class="flex items-center gap-2"><i data-lucide="calendar" class="h-4 w-4 text-brand-blue"></i> <strong>Experiencia:</strong> [AÑOS DE EXPERIENCIA]</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-square" class="h-4 w-4 text-brand-blue"></i> <strong>Proyectos:</strong> [NÚMERO DE PROYECTOS]</li>
+                            <li class="flex items-center gap-2"><i data-lucide="map" class="h-4 w-4 text-brand-blue"></i> <strong>Cobertura:</strong> [ZONAS DE COBERTURA]</li>
+                            <li class="flex items-center gap-2"><i data-lucide="settings-2" class="h-4 w-4 text-brand-blue"></i> <strong>Equipamiento:</strong> [MAQUINARIA]</li>
+                        </ul>
+                    </div>
+
+                    <!-- Water Feature Placeholder (Alkalized Water) -->
+                    <div class="bg-brand-light-blue/10 border border-brand-light-blue/20 p-4 rounded-xl text-sm text-brand-dark hidden">
+                        <!-- PENDIENTE DE VALIDACIÓN CON CLIENTE: explicar concepto de agua alcalizada y determinar si existe respaldo técnico para incorporarlo al sitio. -->
+                        <div class="flex gap-3">
+                            <i data-lucide="flask-conical" class="h-5 w-5 text-brand-light-blue flex-shrink-0"></i>
+                            <div>
+                                <strong>Característica especial en evaluación:</strong> [Explicación técnica de "Agua Alcalizada" pendiente de respaldo técnico. No mostrar al público aún.]
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <!-- Placeholders for team/equipment images -->
+                    <div class="h-64 bg-gray-200 rounded-xl overflow-hidden">
+                        <img src="https://placehold.co/400x500/4F772D/ffffff?text=Equipo+Trabajando" alt="Equipo trabajando" class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 bg-gray-200 rounded-xl overflow-hidden mt-8">
+                         <img src="https://placehold.co/400x500/01A7C2/ffffff?text=Maquinaria+Detalle" alt="Maquinaria" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 11 - POR QUÉ HIDRODRILLING -->
+    <section class="py-20 bg-brand-dark text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg class="h-full w-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold mb-4">
+                    ¿Por qué conversar con Hidrodrilling?
+                </h2>
+                <div class="w-20 h-1 bg-brand-light-blue mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Reason 1 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-light-blue transition-colors duration-300">
+                        <i data-lucide="user-check" class="h-8 w-8 text-brand-light-blue group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Atención personalizada</h3>
+                    <p class="text-gray-400 text-sm">Cada proyecto comienza entendiendo la necesidad específica del cliente en su terreno.</p>
+                </div>
+
+                <!-- Reason 2 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-green transition-colors duration-300">
+                        <i data-lucide="message-square" class="h-8 w-8 text-brand-green group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Comunicación clara</h3>
+                    <p class="text-gray-400 text-sm">Explicamos el proceso de forma sencilla, incluso para personas sin conocimientos técnicos.</p>
+                </div>
+
+                <!-- Reason 3 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-earth transition-colors duration-300">
+                        <i data-lucide="target" class="h-8 w-8 text-brand-earth group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Especialización</h3>
+                    <p class="text-gray-400 text-sm">Enfoque centrado en perforación de pozos profundos y soluciones de extracción de agua.</p>
+                </div>
+
+                <!-- Reason 4 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-blue transition-colors duration-300">
+                        <i data-lucide="compass" class="h-8 w-8 text-brand-blue group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Servicio orientado</h3>
+                    <p class="text-gray-400 text-sm">Buscamos que el cliente tenga total claridad sobre las distintas etapas y alcances del proyecto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 12 - PREGUNTAS FRECUENTES -->
+    <section id="faq" class="py-20 bg-brand-gray">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-brand-dark mb-4">
+                    Preguntas Frecuentes
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Resolvemos las dudas más comunes antes de iniciar un proyecto.
+                </p>
+            </div>
+
+            <div class="space-y-4" id="accordion">
+                <!-- FAQ 1 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-brand-dark text-lg">¿Cuánto cuesta perforar un pozo profundo?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 text-gray-500 transform transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 pt-2 text-gray-600 bg-white">
+                        <p class="mb-4">El valor depende de las características particulares de cada proyecto, incluyendo factores como ubicación, condiciones del terreno, profundidad y alcance del trabajo. Para recibir orientación, lo recomendable es enviarnos los antecedentes básicos de tu proyecto por WhatsApp.</p>
+                        <a href="#" onclick="window.open(getWaUrl('faq'), '_blank')" class="inline-flex items-center text-sm font-semibold text-brand-blue hover:text-brand-light-blue">
+                            Solicitar información <i data-lucide="arrow-right" class="h-4 w-4 ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-brand-dark text-lg">¿Cuántos metros hay que perforar?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 text-gray-500 transform transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 pt-2 text-gray-600 bg-white">
+                        <p>No existe una profundidad única para todos los proyectos. Las condiciones pueden variar según el terreno, la napa freática y otros factores geológicos. Hidrodrilling debe evaluar los antecedentes disponibles antes de entregar una orientación estimada.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-brand-dark text-lg">¿Trabajan en parcelas y sectores rurales?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 text-gray-500 transform transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 pt-2 text-gray-600 bg-white">
+                        <p>Sí, Hidrodrilling está orientado principalmente a proyectos de terrenos, parcelas y sectores rurales que necesitan evaluar soluciones de perforación de pozos profundos al no contar con acceso a redes tradicionales.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-brand-dark text-lg">¿Pueden garantizar que encontrarán agua?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 text-gray-500 transform transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 pt-2 text-gray-600 bg-white">
+                        <p>Las condiciones subterráneas pueden variar drásticamente de un terreno a otro, por lo que no corresponde realizar una garantía general sin conocer las características específicas del proyecto. Nuestro equipo puede orientarte de forma honesta sobre el proceso y los antecedentes necesarios para evaluar tu caso.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-brand-dark text-lg">¿Cuánto demora una perforación?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 text-gray-500 transform transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 pt-2 text-gray-600 bg-white">
+                        <p>El tiempo de trabajo operativo en terreno puede variar dependiendo de la profundidad, el tipo de suelo y el alcance total de cada proyecto. Una vez revisados los antecedentes, Hidrodrilling podrá entregar información más específica sobre plazos.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-brand-dark text-lg">¿Cómo puedo solicitar una cotización?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 text-gray-500 transform transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 pt-2 text-gray-600 bg-white">
+                        <p>Puedes escribir directamente a nuestro WhatsApp indicando la ubicación del terreno y una breve descripción de lo que necesitas. Con esos antecedentes podremos orientarte rápidamente sobre los siguientes pasos.</p>
+                        <p class="mt-2 text-sm"><strong>Información útil para enviar:</strong> Ubicación aproximada, tipo de proyecto (parcela, campo, etc.) y necesidad de agua.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 7 -->
+                <div class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-button w-full px-6 py-4 text-left flex justify-between items-center focus:outline-none bg-white hover:bg-gray-50 transition-colors">
+                        <span class="font-bold text-brand-dark text-lg">¿En qué zonas trabajan?</span>
+                        <i data-lucide="chevron-down" class="h-5 w-5 text-gray-500 transform transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-4 pt-2 text-gray-600 bg-white">
+                        <p>[PENDIENTE: incorporar cobertura geográfica exacta entregada por Hidrodrilling. Por favor consúltenos por WhatsApp indicando su ubicación.]</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-10 text-center">
+                 <p class="text-gray-600 mb-4">¿Tienes otra consulta?</p>
+                 <a href="#" onclick="window.open(getWaUrl('faq'), '_blank')" class="inline-flex items-center gap-2 bg-white border border-gray-300 text-gray-700 hover:bg-gray-50 px-6 py-2 rounded-lg font-medium transition-colors">
+                    <i data-lucide="message-circle" class="h-4 w-4"></i> Preguntar por WhatsApp
+                 </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 13 - CTA DE ALTA CONVERSIÓN -->
+    <section class="relative py-24 bg-brand-blue overflow-hidden">
+        <!-- Abstract Overlay -->
+        <div class="absolute inset-0 z-0 opacity-20">
+            <svg viewBox="0 0 1440 320" class="absolute bottom-0 w-full h-auto">
+                <path fill="#ffffff" fill-opacity="1" d="M0,160L48,170.7C96,181,192,203,288,197.3C384,192,480,160,576,160C672,160,768,192,864,208C960,224,1056,224,1152,197.3C1248,171,1344,117,1392,90.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="text-3xl md:text-5xl font-heading font-extrabold text-white mb-6">
+                ¿Necesitas evaluar una solución de agua para tu terreno?
+            </h2>
+            <p class="text-xl text-blue-100 mb-10">
+                Tu proyecto puede comenzar con una conversación. Cuéntanos dónde se encuentra tu terreno y qué necesitas. Podemos comenzar a orientarte directamente por WhatsApp.
+            </p>
+            
+            <a href="#" onclick="window.open(getWaUrl('final'), '_blank')" class="inline-flex bg-whatsapp hover:bg-green-500 text-white px-10 py-5 rounded-2xl font-bold text-xl transition-all shadow-xl hover:shadow-2xl items-center gap-3 transform hover:-translate-y-1 mb-4">
+                <i data-lucide="message-circle" class="h-7 w-7"></i>
+                SOLICITAR EVALUACIÓN POR WHATSAPP
+            </a>
+            
+            <p class="text-blue-200 text-sm flex items-center justify-center gap-2">
+                <i data-lucide="shield-check" class="h-4 w-4"></i> Contacto directo con Hidrodrilling.
+            </p>
+            <p class="text-white font-medium mt-2">WhatsApp: +56 9 4892 8982</p>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 14 - FOOTER -->
+    <footer class="bg-brand-dark pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                
+                <!-- Brand Info -->
+                <div class="md:col-span-1">
+                    <a href="#" class="flex items-center gap-2 mb-4">
+                        <i data-lucide="droplet" class="h-6 w-6 text-brand-light-blue"></i>
+                        <span class="font-heading font-bold text-xl text-white tracking-tight">HIDRODRILLING</span>
+                    </a>
+                    <p class="text-gray-400 text-sm mb-6">
+                        Perforación de pozos profundos y soluciones de extracción de agua para terrenos y sectores rurales.
+                    </p>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Navegación</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#inicio" class="text-gray-400 hover:text-white transition-colors">Inicio</a></li>
+                        <li><a href="#solucion" class="text-gray-400 hover:text-white transition-colors">Servicios</a></li>
+                        <li><a href="#proceso" class="text-gray-400 hover:text-white transition-colors">Cómo trabajamos</a></li>
+                        <li><a href="#proyectos" class="text-gray-400 hover:text-white transition-colors">Proyectos</a></li>
+                        <li><a href="#faq" class="text-gray-400 hover:text-white transition-colors">Preguntas frecuentes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contacto</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li>
+                            <a href="#" onclick="window.open(getWaUrl('final'), '_blank')" class="flex items-center gap-3 text-gray-400 hover:text-whatsapp transition-colors">
+                                <i data-lucide="phone" class="h-5 w-5"></i>
+                                +56 9 4892 8982
+                            </a>
+                        </li>
+                        <li class="flex items-start gap-3 text-gray-400">
+                            <i data-lucide="map-pin" class="h-5 w-5 flex-shrink-0"></i>
+                            <span>[PENDIENTE: Dirección comercial si existe]</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-gray-400">
+                            <i data-lucide="mail" class="h-5 w-5 flex-shrink-0"></i>
+                            <span>[PENDIENTE: Email comercial]</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Legal/Social placeholders -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Política de privacidad</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Términos y condiciones</a></li>
+                    </ul>
+                    <div class="mt-6">
+                         <h4 class="text-white font-bold mb-3 text-sm">Redes Sociales (Pendiente)</h4>
+                         <div class="flex gap-3 text-gray-500">
+                             <div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center"><i data-lucide="instagram" class="h-4 w-4"></i></div>
+                             <div class="w-8 h-8 rounded-full bg-gray-800 flex items-center justify-center"><i data-lucide="facebook" class="h-4 w-4"></i></div>
+                         </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">
+                    &copy; <span id="current-year"></span> Hidrodrilling. Todos los derechos reservados.
+                </p>
+                <p class="text-gray-600 text-xs">
+                    Diseñado para conectar.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="#" onclick="window.open(getWaUrl('final'), '_blank')" class="fixed bottom-6 right-6 z-50 flex items-center gap-3 group" aria-label="Contactar por WhatsApp">
+        <!-- Optional Info Bubble (hidden on mobile, appears on desktop hover) -->
+        <div class="hidden md:block bg-white text-brand-dark px-4 py-2 rounded-lg shadow-lg font-medium text-sm transform transition-all translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 pointer-events-none border border-gray-100">
+            ¿Necesitas orientación? Escríbenos
+        </div>
+        <!-- Button -->
+        <div class="bg-whatsapp hover:bg-green-500 text-white w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center shadow-xl transition-transform transform hover:scale-110 whatsapp-float">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+                <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+            </svg>
+        </div>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Update Copyright Year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('nav-scrolled');
+                navbar.classList.remove('py-3');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+                navbar.classList.add('py-3');
+            }
+        });
+
+        // FAQ Accordion Logic
+        const faqButtons = document.querySelectorAll('.faq-button');
+        
+        faqButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle current FAQ
+                content.classList.toggle('hidden');
+                
+                // Rotate Icon
+                if (content.classList.contains('hidden')) {
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    icon.style.transform = 'rotate(180deg)';
+                }
+
+                // Optional: Close others (uncomment to enable accordion style)
+                /*
+                faqButtons.forEach(otherBtn => {
+                    if (otherBtn !== button) {
+                        otherBtn.nextElementSibling.classList.add('hidden');
+                        otherBtn.querySelector('i').style.transform = 'rotate(0deg)';
+                    }
+                });
+                */
+            });
+        });
+
+        // Analytics events placeholders (for future implementation)
+        const trackEvent = (eventName) => {
+            console.log(`Event triggered: ${eventName}`);
+            // if (typeof gtag === 'function') { gtag('event', eventName); }
+        };
+
+        // Attach click listeners to specific CTA variations if needed for tracking
+        // (Currently handled inline with window.open to keep HTML clean, 
+        // but can be separated here if complex tracking is added later).
+    </script>
+</body>
+</html>
